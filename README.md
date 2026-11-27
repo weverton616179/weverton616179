@@ -36,7 +36,13 @@ Computer Science student and Junior Web Developer specializing in PHP, Laravel, 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=lua,robloxstudio&perline=2" />
   <a href="https://github.com/rojo-rbx/rojo">
-    <img height="48" src="https://img.shields.io/badge/Rojo-3b1054?style=for-the-badge&logoColor=white" alt="Rojo" />
+    <img height="48" src="https://img.shields.io/badge/Rojo-b81414?style=for-the-badge&logoColor=white" alt="Rojo" />
+  </a>
+  <a href="https://github.com/dphfox/Fusion">
+    <img height="48" src="https://img.shields.io/badge/Fusion-3b1054?style=for-the-badge&logoColor=white" alt="Fusion" />
+  </a>
+  <a href="https://github.com/1Axen/blink">
+    <img height="48" src="https://img.shields.io/badge/Blink-7b68ee?style=for-the-badge&logoColor=white" alt="Blink" />
   </a>
 </p>
 
